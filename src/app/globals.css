@@ -1,0 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base { * { @apply border-ink/10; } html { scroll-behavior: smooth; } body { @apply bg-blush font-body text-ink antialiased; } }
+@layer components { .shell { @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12; } .eyebrow { @apply text-[11px] font-semibold uppercase tracking-[.22em] text-rose; } .button { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition duration-300; } .button-primary { @apply button bg-rose text-white hover:-translate-y-0.5 hover:bg-[#c81751] hover:shadow-lg; } .button-secondary { @apply button bg-white text-ink ring-1 ring-ink/10 hover:bg-pink/30; } }
